@@ -122,7 +122,7 @@ https://artclass.site/
 https://v4-snowy.vercel.app/
 https://subscribe.artclass.site/
 
-Phantom Games
+Phantom Learning Games
 https://walkingwithtrees.iii.cl/
 https://treesinahometrtrtrtr.iii.cl/
 https://firewall-stock.shop/
@@ -152,7 +152,7 @@ https://phantom.delusionz.xyz/
 https://phantomgames.dev/
 https://phantoms.gq/
 
-Tinf0il
+Tinf0il Learning Games
 https://staff.greenvilleducation.tk/
 https://tinf0il.tech/
 https://commanders.design/
@@ -161,7 +161,7 @@ https://calculusproblems.online/
 https://f0lga.tech/
 https://primemath.lol/
 
-Doge
+Doge Learning Games
 https://dogesurf.app/app
 https://geography.kaspichan.org/app
 https://dashboard.worksheetsforteachers.org/app
@@ -179,7 +179,7 @@ https://p-vedah38711.b4a.run/app
 https://p-vedah38711.b4a.run/app
 https://education-gefyopudra.b4a.run/app
 
-Plexile Arcade
+Plexile Arcade Learning Games
 https://plexile-arcade.glitch.me/home.html
 https://plexile-arcade-2.glitch.me/home.html
 https://plexile-arcade.jesusclapsu.repl.co/home.html
@@ -188,7 +188,7 @@ https://33-ezschoolmath-problems.glitch.me/home.html
 https://3ez-math-w0rksheets.glitch.me/home.html
 https://cool-math-stuff4school.glitch.me/home.html
 
-Astroid
+Astroid Learning Games
 https://new.easychargebatteries.com/
 https://kahoot.mine.bz/
 https://tim.sotna.org/
